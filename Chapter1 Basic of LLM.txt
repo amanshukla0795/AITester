@@ -1,0 +1,7 @@
+Chapert 1 Basic of LLM
+
+
+What is LLM? 
+
+Large language Model is a type of artificial intelligence deep learning model trained on massive datasets to understand, summarize, translate, and generate human-like text
+
